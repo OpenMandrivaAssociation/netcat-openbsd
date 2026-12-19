@@ -1,10 +1,10 @@
 Name:       netcat-openbsd
 Version:    1.229
-Release:    1
+Release:    2
 Summary:    Reads and writes data across network connections using TCP or UDP
 Group:      Networking/Other 
 License:    BSD
-URL:        https://www.openbsd.org/cgi-bin/cvsweb/src/usr.bin/nc/
+URL:        https://www.openbsd.org/
 BuildRequires:	make
 BuildRequires:	pkgconfig(libbsd)
 Obsoletes:      netcat-bsd
